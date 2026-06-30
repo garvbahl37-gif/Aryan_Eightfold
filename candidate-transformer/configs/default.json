@@ -1,0 +1,23 @@
+{
+  "name": "default",
+  "description": "Full canonical projection with the complete field set.",
+  "include_confidence": false,
+  "include_provenance": false,
+  "include_overall_confidence": true,
+  "on_missing": "null",
+  "fields": [
+    { "path": "candidate_id", "from": "candidate_id", "type": "string" },
+    { "path": "full_name", "from": "full_name", "type": "string" },
+    { "path": "emails", "from": "emails[]", "type": "array" },
+    { "path": "phones", "from": "phones[]", "type": "array" },
+    { "path": "location.city", "from": "location.city", "type": "string" },
+    { "path": "location.region", "from": "location.region", "type": "string" },
+    { "path": "location.country", "from": "location.country_code", "type": "string" },
+    { "path": "headline", "from": "headline", "type": "string" },
+    { "path": "years_experience", "from": "years_experience", "type": "number" },
+    { "path": "skills", "from": "skills[].name", "type": "array" },
+    { "path": "links", "from": "links[].url", "type": "array" },
+    { "path": "experience", "from": "experience[]", "type": "array" },
+    { "path": "education", "from": "education[]", "type": "array" }
+  ]
+}

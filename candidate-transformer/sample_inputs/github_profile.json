@@ -1,0 +1,15 @@
+{
+  "login": "priyasharma",
+  "name": "Priya Sharma",
+  "bio": "Backend & data platform engineer",
+  "location": "Bangalore, India",
+  "blog": "https://priyasharma.dev",
+  "html_url": "https://github.com/priyasharma",
+  "email": "priya.sharma@gmail.com",
+  "repos": [
+    { "name": "ingestion-engine", "language": "Python" },
+    { "name": "ui-toolkit", "language": "TypeScript" },
+    { "name": "stream-proc", "language": "Go" },
+    { "name": "legacy-api", "language": "Java" }
+  ]
+}

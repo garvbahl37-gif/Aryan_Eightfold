@@ -1,0 +1,25 @@
+{
+  "full_name": "Priya Sharma",
+  "emails": ["priya.sharma@gmail.com"],
+  "phones": ["+91 98765 43210"],
+  "location": "Bengaluru, Karnataka, India",
+  "headline": "Senior Software Engineer",
+  "years_experience": 6.5,
+  "skills": ["Python", "Java Script", "ReactJS", "Kafka", "Spark", "AWS"],
+  "links": ["https://linkedin.com/in/priyasharma"],
+  "experience": [
+    {
+      "company": "Acme Corp",
+      "title": "Senior Software Engineer",
+      "start_date": "2021-01",
+      "is_current": true
+    }
+  ],
+  "education": [
+    {
+      "institution": "Indian Institute of Technology",
+      "degree": "B.Tech",
+      "field_of_study": "Computer Science"
+    }
+  ]
+}

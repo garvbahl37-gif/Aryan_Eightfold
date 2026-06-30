@@ -1,0 +1,19 @@
+{
+  "name": "recruiter_view",
+  "description": "Compact view for recruiters: contact + headline skills, with confidence.",
+  "include_confidence": true,
+  "include_provenance": false,
+  "include_overall_confidence": true,
+  "on_missing": "null",
+  "fields": [
+    { "path": "name", "from": "full_name", "type": "string", "required": true },
+    { "path": "contact.primary_email", "from": "emails[0]", "type": "string", "required": true },
+    { "path": "contact.primary_phone", "from": "phones[0]", "type": "string" },
+    { "path": "location", "from": "location.city", "type": "string" },
+    { "path": "country", "from": "location.country_code", "type": "string" },
+    { "path": "headline", "from": "headline", "type": "string" },
+    { "path": "years_experience", "from": "years_experience", "type": "number" },
+    { "path": "skills", "from": "skills[].name", "type": "array" },
+    { "path": "skill_count", "from": "skills[]", "type": "number", "transform": "count" }
+  ]
+}

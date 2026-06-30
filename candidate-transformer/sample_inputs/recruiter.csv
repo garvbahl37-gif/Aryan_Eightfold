@@ -1,0 +1,2 @@
+name,email,phone,location,headline,years_experience,skills,current_company,linkedin,github
+Priya S,"priya.sharma@gmail.com; priya@workmail.com",98765 43210,"Bengaluru, India",Software Development Engineer II,6,"JS, React, Python, Postgres, Docker, Kafka",Acme Corp,https://linkedin.com/in/priyasharma,https://github.com/priyasharma

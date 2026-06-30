@@ -1,0 +1,22 @@
+Priya Sharma
+Senior Software Engineer
+priya.sharma@gmail.com | +91 98765 43210 | Bengaluru, India
+https://github.com/priyasharma | https://linkedin.com/in/priyasharma
+
+Summary
+Backend-focused engineer with experience building distributed data platforms and
+high-throughput services. Passionate about clean architecture and reliability.
+
+Skills
+Python, JavaScript, TypeScript, React, Node.js, FastAPI, PostgreSQL, Kafka,
+Docker, Kubernetes, AWS, Machine Learning
+
+Experience
+Senior Software Engineer, Acme Corp | Jan 2021 - Present
+  - Designed a multi-source ingestion pipeline processing 2M records/day.
+  - Led migration to a Kafka-based event architecture.
+Software Engineer, Globex Systems | Jun 2018 - Dec 2020
+  - Built REST APIs in Django serving 500k MAU.
+
+Education
+B.Tech in Computer Science, Indian Institute of Technology | 2014 - 2018

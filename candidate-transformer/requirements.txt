@@ -1,0 +1,18 @@
+# ── Core runtime dependencies ────────────────────────────────────────────────
+pydantic>=2.7,<3.0          # canonical models + strict validation
+fastapi>=0.110              # optional HTTP surface (app/api.py)
+uvicorn>=0.29               # ASGI server for the FastAPI surface
+typer>=0.12                 # CLI framework
+pandas>=2.2                 # CSV ingestion
+rapidfuzz>=3.6              # fuzzy matching for skill canonicalization + dedup
+PyMuPDF>=1.24               # PDF text extraction (imported as `fitz`)
+phonenumbers>=8.13          # E.164 phone normalization
+pycountry>=23.12            # ISO-3166 country resolution
+dateparser>=1.2             # tolerant date parsing -> YYYY-MM
+
+# ── Optional / quality-of-life ───────────────────────────────────────────────
+rich>=13.7                  # pretty CLI logs and tables
+loguru>=0.7                 # structured logging
+
+# ── Dev / test ───────────────────────────────────────────────────────────────
+pytest>=8.0

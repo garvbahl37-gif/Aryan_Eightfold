@@ -1,0 +1,187 @@
+{
+  "candidate": {
+    "candidate_id": "candidate-001",
+    "full_name": "Priya Sharma",
+    "emails": [
+      "priya.sharma@gmail.com",
+      "priya@workmail.com",
+      "priya.personal@gmail.com"
+    ],
+    "phones": [
+      "+919876543210"
+    ],
+    "location": {
+      "city": "Bengaluru",
+      "region": null,
+      "country": "IN"
+    },
+    "headline": "Senior Software Engineer",
+    "years_experience": 6.0,
+    "skills": [
+      "Python",
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Node.js",
+      "FastAPI",
+      "PostgreSQL",
+      "Kafka",
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "Machine Learning",
+      "Spark",
+      "Go",
+      "Java"
+    ],
+    "links": [
+      "https://github.com/priyasharma",
+      "https://linkedin.com/in/priyasharma",
+      "https://priyasharma.dev"
+    ],
+    "experience": [
+      {
+        "company": "Acme Corp",
+        "title": "Senior Software Engineer",
+        "start_date": "2021-01",
+        "end_date": null,
+        "is_current": true,
+        "description": null
+      },
+      {
+        "company": "Globex Systems",
+        "title": "Software Engineer",
+        "start_date": "2018-06",
+        "end_date": "2020-12",
+        "is_current": false,
+        "description": null
+      }
+    ],
+    "education": [
+      {
+        "institution": "Indian Institute of Technology",
+        "degree": "B.Tech in Computer Science",
+        "field_of_study": "Computer Science",
+        "start_date": null,
+        "end_date": null
+      }
+    ],
+    "overall_confidence": 0.8983
+  },
+  "validation": {
+    "ok": true,
+    "error_count": 0,
+    "warning_count": 0,
+    "issues": []
+  },
+  "processing_report": {
+    "candidate_id": "candidate-001",
+    "sources_processed": [
+      "Resume (resume.pdf)",
+      "Recruiter CSV (recruiter.csv)",
+      "ATS JSON (ats_profile.json)",
+      "GitHub (github_profile.json)",
+      "Recruiter Notes (priya.notes.txt)"
+    ],
+    "sources_failed": [],
+    "timings": {
+      "extract": 1.471049,
+      "normalize": 0.011886,
+      "cluster": 4e-05,
+      "merge": 0.000782,
+      "project": 0.000218,
+      "validate": 2.5e-05
+    },
+    "total_seconds": 1.484047,
+    "statistics": {
+      "merged_field_count": 29,
+      "duplicates_removed": 28,
+      "fragments_clustered": 5,
+      "average_confidence": 0.8983
+    },
+    "dedup_details": [
+      "emails: removed 3 duplicate(s)",
+      "phones: removed 3 duplicate(s)",
+      "links: removed 4 duplicate(s)",
+      "skills: removed 18 duplicate(s)",
+      "experience: removed 2 duplicate(s)",
+      "education: removed 1 duplicate(s)"
+    ],
+    "normalization_summary": {
+      "phones_normalized": 4,
+      "emails_normalized": 6,
+      "skills_canonicalized": 33,
+      "locations_resolved": 4
+    },
+    "conflicts": [
+      {
+        "field": "full_name",
+        "chosen_value": "Priya Sharma",
+        "chosen_source": "Resume",
+        "rejected": [
+          {
+            "source": "Recruiter CSV",
+            "value": "Priya S"
+          }
+        ],
+        "policy": "longest_valid_name",
+        "explanation": "0.90 base (Resume) +0.10 agreement(x3) -0.10 conflict = 0.90"
+      },
+      {
+        "field": "headline",
+        "chosen_value": "Senior Software Engineer",
+        "chosen_source": "Resume",
+        "rejected": [
+          {
+            "source": "Recruiter CSV",
+            "value": "Software Development Engineer II"
+          },
+          {
+            "source": "GitHub",
+            "value": "Backend & data platform engineer"
+          }
+        ],
+        "policy": "highest_trust",
+        "explanation": "0.90 base (Resume) +0.05 agreement(x2) -0.10 conflict = 0.85"
+      },
+      {
+        "field": "years_experience",
+        "chosen_value": 6.0,
+        "chosen_source": "Recruiter CSV",
+        "rejected": [
+          {
+            "source": "ATS JSON",
+            "value": 6.5
+          },
+          {
+            "source": "Resume",
+            "value": 8.0
+          },
+          {
+            "source": "Recruiter Notes",
+            "value": 7.0
+          }
+        ],
+        "policy": "highest_trust",
+        "explanation": "0.85 base (Recruiter CSV) -0.10 conflict = 0.75"
+      }
+    ],
+    "field_policies": {
+      "full_name": "Choose the longest valid name; ties broken by source trust.",
+      "emails": "Union of all sources after normalization.",
+      "phones": "Union of all sources after E.164 normalization.",
+      "skills": "Union after canonicalization (dedupe by canonical name).",
+      "links": "Union by URL.",
+      "headline": "Highest-trust source wins.",
+      "years_experience": "Highest-trust source wins; resume-derived values preferred.",
+      "location": "Highest-trust source wins (compared by resolved country).",
+      "experience": "Merge by company; most complete entry per company.",
+      "education": "Merge by institution."
+    },
+    "warnings": [
+      "[Merge] Conflict on 'full_name': kept 'Priya Sharma' (Resume); rejected ['Priya S']",
+      "[Merge] Conflict on 'headline': kept 'Senior Software Engineer' (Resume); rejected ['Software Development Engineer II', 'Backend & data platform engineer']",
+      "[Merge] Conflict on 'years_experience': kept 6.0 (Recruiter CSV); rejected [6.5, 8.0, 7.0]"
+    ]
+  }
+}

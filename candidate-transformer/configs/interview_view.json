@@ -1,0 +1,17 @@
+{
+  "name": "interview_view",
+  "description": "Interviewer-facing view: identity, skills and full work/education history.",
+  "include_confidence": false,
+  "include_provenance": false,
+  "include_overall_confidence": true,
+  "on_missing": "omit",
+  "fields": [
+    { "path": "candidate", "from": "full_name", "type": "string", "required": true },
+    { "path": "current_role", "from": "headline", "type": "string" },
+    { "path": "primary_skills", "from": "skills[].name", "type": "array" },
+    { "path": "skills_summary", "from": "skills[].name", "type": "string", "transform": "join_comma" },
+    { "path": "experience", "from": "experience[]", "type": "array" },
+    { "path": "education", "from": "education[]", "type": "array" },
+    { "path": "profiles", "from": "links[].url", "type": "array" }
+  ]
+}

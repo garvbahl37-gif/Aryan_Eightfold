@@ -1,0 +1,5 @@
+Screening call with Priya on Tuesday. Reachable at +91 98765 43210 or
+priya.personal@gmail.com. Currently based in Mumbai, India (relocating to
+Bengaluru). Roughly 7 years of experience. Very strong in Python, Kafka and
+Spark; comfortable with Docker and Kubernetes. Mentioned interest in machine
+learning side projects. Notice period ~30 days.
